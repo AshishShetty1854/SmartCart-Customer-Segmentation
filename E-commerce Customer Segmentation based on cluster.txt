@@ -1,0 +1,67 @@
+SmartCart
+
+E-commerce Customer Segmentation System
+
+Cluster 0: Red
+Low/ Moderate Income
+Low/ Moderate Income
+
+Cluster 1: Blue
+High Income 
+High Spending
+
+Cluster 2: Yellow
+Low Income
+Low Spending
+
+Cluster 3: Green
+Moderate - High Income
+High Spending
+
+Cluster 1,3 ---> Premium Customers
+Cluster 0,2 ---> Price Sensitive
+
+Cluster 0 
+- More Children
+- Slightly low age
+- Poor Response (Marketing campaign)
+- Partners
+- Web visits High
+- Web, Catalogue, Store purchase Low
+
+These are family Shoppers 
+Need to give Discount coupons 
+
+Cluster 1 
+- Fewer Children
+- Slightly high age
+- Average Response (Marketing campaign)
+- Partners
+- Web visits low
+- Web, Catalogue, Store purchase High
+
+Need to give Loyalty Programs
+
+
+Cluster 2 
+- More Children
+- Slightly low age
+- Average Response (Marketing campaign)
+- Alone
+- Web visits high
+- Web, Catalogue, Store purchase low
+
+These are Digital Browser customers
+Need to target during sales - giving heavy discount coupons
+
+Cluster 3 
+- Fewer Children
+- Slightly high age
+- Best Response (Marketing campaign)
+- Alone
+- Web visits low
+- Web, Catalogue, Store purchase High
+
+They give the best ROI
+High Value singles
+Need to give them Premium Services
